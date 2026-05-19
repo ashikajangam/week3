@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Restaurant Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuVJs29YEW-SqYB2yYSQXGTfIp8Bv1U8ewhA&s" width="50px;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#about">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#menu">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#contact">Contact</a>
+        </li>
+    </ul>
+    </div>
+    </div>
+    </nav>
+    <!-- Restaurant Hero Section -->
+<section class="d-flex align-items-center justify-content-center text-center text-white" 
+         style="height: 100vh; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600') center/cover no-repeat;">
+  
+  <div class="container">
+    <h1 class="display-3 fw-bold mb-3">Andhra Ruchulu</h1>
+    <p class="lead mb-4 fst-italic">Authentic flavors, unforgettable taste</p>
+    <a href="#menu" class="btn btn-warning btn-lg px-5 py-2 fw-semibold shadow">
+      Order Now
+    </a>
+  </div>
+  </section>
+  <!--About Section-->
+<section class="py-5 bg-light" id="about">
+  <div class="container py-4 px-3 px-md-4">
+    <div class="row align-items-center g-4 p-3">
+      <div class="col-lg-6 p-3 p-md-4">
+        <h1 class="fw-bold mb-3 ps-2">About <span class="text-danger">Andhra Ruchulu</span></h1>
+        <p>
+          Welcome to Andhra Ruchulu, where tradition meets taste. We bring you the authentic flavors of Andhra Pradesh with recipes passed down through generations. From fiery Gongura Pachadi and spicy Chepala Pulusu to aromatic Biryanis and crispy Punugulu, every dish is prepared with handpicked spices and pure ghee. Our chefs from Guntur and Vijayawada ensure you experience the real "karam" and "ruchi" that Andhra food is famous for.
+        </p>
+        <div class="ps-2">
+          <a href="#menu" class="btn btn-danger px-4 py-2 fw-semibold mt-3">
+            Order Now
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6 p-3 p-md-4">
+        <div class="d-flex flex-column gap-3 p-2">
+          <img src="https://b.zmtcdn.com/data/pictures/8/3600148/4138675d30b06951a1a0cf2d509cf1cb_featured_v2.jpg" 
+               class="img-fluid rounded shadow p-1 bg-white" 
+               alt="Andhra Ruchulu Dishes">
+          <img src="https://b.zmtcdn.com/data/pictures/chains/2/18388162/9c69f92085d78ad70abdca78f909b0b6.jpg?fit=around|960:500&crop=960:500;*,*" 
+               class="img-fluid rounded shadow p-1 bg-white" 
+               alt="Andhra Meals">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="container mt-5" id="menu">
+    <h1 class="fw-bold text-center text-danger mb-5">Our Menu</h1>
+    <div class="row g-4">
+        
+        <div class="col-12 col-md-6 col-lg-3 text-center">
+            <div class="card food-card p-3 h-100 border-0 shadow">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUkFl4-e90gihmLEM7TZZ-LTbwkWQ47VaLMQ&s" 
+                     class="card-img-top rounded-3" 
+                     alt="Special Chicken Biryani"
+                     style="height: 180px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Special Chicken Biryani</h5>
+                    <h4 class="text-danger fw-bold my-2">₹280</h4>
+                    <button class="btn btn-warning mt-auto rounded-pill">
+                        Add To Cart <i class="fa-solid fa-cart-arrow-down ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-center">
+            <div class="card food-card p-3 h-100 border-0 shadow">
+                <img src="https://media-assets.swiggy.com/swiggy/image/upload/f_auto,q_auto,fl_lossy/RX_THUMBNAIL/IMAGES/VENDOR/2024/11/22/166a683c-2d1b-4d3e-8983-c8b389a84130_15963.jpg" 
+                     class="card-img-top rounded-3" 
+                     alt="Andhra Meals"
+                     style="height: 180px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Andhra Meals</h5>
+                    <h4 class="text-danger fw-bold my-2">₹180</h4>
+                    <button class="btn btn-warning mt-auto rounded-pill">
+                        Add To Cart <i class="fa-solid fa-cart-arrow-down ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-center">
+            <div class="card food-card p-3 h-100 border-0 shadow">
+                <img src="https://i0.wp.com/theculinarykonnoisseur.in/wp-content/uploads/2021/07/mutton-gongura-wm-4.jpg?fit=1200%2C695&ssl=1" 
+                     class="card-img-top rounded-3" 
+                     alt="Gongura Mutton"
+                     style="height: 180px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Gongura Mutton</h5>
+                    <h4 class="text-danger fw-bold my-2">₹350</h4>
+                    <button class="btn btn-warning mt-auto rounded-pill">
+                        Add To Cart <i class="fa-solid fa-cart-arrow-down ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 text-center">
+            <div class="card food-card p-3 h-100 border-0 shadow">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3jUSb51WURccuRgD3RpOrEn8EM-ZqQA2m3A&s" 
+                     class="card-img-top rounded-3" 
+                     alt="Punugulu"
+                     style="height: 180px; object-fit: cover;">
+                <div class="card-body d-flex flex-column">
+                    <h5 class="fw-bold">Punugulu</h5>
+                    <h4 class="text-danger fw-bold my-2">₹120</h4>
+                    <button class="btn btn-warning mt-auto rounded-pill">
+                        Add To Cart <i class="fa-solid fa-cart-arrow-down ms-1"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- contact Section -->
+<section class="py-5 bg-light" id="contact">
+  <div class="container">
+    <h1 class="fw-bold text-center text-danger mb-5">Contact</h1>
+    
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8">
+        <div class="card shadow border-0" style="border-radius: 15px;">
+          <div class="card-body p-4 p-md-5">
+            
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label fw-semibold">Full Name</label>
+                <input type="text" class="form-control form-control-lg" id="name" placeholder="Enter your name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label fw-semibold">Email Address</label>
+                <input type="email" class="form-control form-control-lg" id="email" placeholder="Enter your email" required>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label fw-semibold">Phone Number</label>
+                <input type="tel" class="form-control form-control-lg" id="phone" placeholder="Enter your phone number" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="persons" class="form-label fw-semibold">Number of Persons</label>
+                <select class="form-select form-select-lg" id="persons" required>
+                  <option value="" selected disabled>Select persons</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 Persons</option>
+                
+                </select>
+              </div>
+              <div class="mb-4">
+                <label for="message" class="form-label fw-semibold">Message</label>
+                <textarea class="form-control" id="message" rows="4" placeholder="Typingg...."></textarea>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-danger btn-lg rounded-pill fw-semibold">
+                 Submit <i class="fa-solid fa-calendar-check ms-2"></i>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Footer Section -->
+<footer>
+    <p class="mb-0 text-center">&copy; 2026 <span class="text-warning fw-bold">Andhra Ruchulu</span>. All Rights Reserved.</p>
+</footer>
+
+
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+                crossorigin="anonymous"></script>
+</body>
+
+</html>
